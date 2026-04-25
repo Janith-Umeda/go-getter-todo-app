@@ -9,8 +9,8 @@ import {
   Copy,
   Check
 } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
-import { TaskProject, ProjectPermissions } from '../types';
+import { motion } from 'motion/react';
+import { TaskProject, ProjectPermissions } from '@/types';
 
 interface ShareModalProps {
   project: TaskProject | null;
